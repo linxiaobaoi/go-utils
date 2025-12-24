@@ -1,12 +1,3 @@
-/**
-* Created by GoLand
-* User: lingm
-* Date: 2023/6/12
-* Time: 下午 01:57
-* Author: 现在的努力是为了小时候吹过的NB
-* Atom: 小白从不写注释！！！
- */
-
 package service
 
 import (
